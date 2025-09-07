@@ -1,12 +1,12 @@
 # 🌐 Arquitetura de Aplicação Web na AWS
 
-![Arquitetura do Projeto](./docs/arquitetura.png)
+![Arquitetura do Projeto](./docs/image.png)
 
 ## ✨ Sobre o Projeto
 
-Esse projeto foi uma jornada incrível de aprendizado sobre como construir uma aplicação web escalável, segura e eficiente utilizando os serviços da AWS. A ideia era entender como os componentes se conectam, desde o momento em que o usuário acessa a aplicação até o processamento dos dados no backend.
+Esse projeto foi uma jornada de aprendizado sobre como construir uma aplicação web escalável, utilizando os serviços da AWS. A ideia era entender como os componentes se conectam, desde o momento em que o usuário acessa a aplicação até o processamento dos dados no backend.
 
-Eu criei essa arquitetura pensando em boas práticas de performance, segurança e monitoramento. Cada serviço foi escolhido com um propósito específico, e abaixo explico como tudo se encaixa.
+Cada serviço foi escolhido com um propósito específico, e abaixo explico como tudo se encaixa.
 
 ---
 
